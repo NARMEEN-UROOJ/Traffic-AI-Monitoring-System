@@ -3,6 +3,12 @@
 A real-time AI-powered traffic monitoring system built with YOLOv8, 
 Q-Learning, and a Goal-Based Intelligent Agent.
 
+
+https://github.com/user-attachments/assets/3e7159d5-9dc0-40ca-9076-4243ede9cf05
+
+
+
+
 ---
 
 ##Author
